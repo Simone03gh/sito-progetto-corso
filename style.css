@@ -1,0 +1,398 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #f5f5f5;
+    background-color: #101010;
+}
+
+/* INTESTAZIONE E LOGO */
+
+header {
+    background-color: #080808;
+    text-align: center;
+    padding: 12px 20px 0;
+    border-bottom: 3px solid #ef4b1b;
+}
+
+.logo img {
+    width: 245px;
+    max-width: 80%;
+    height: auto;
+}
+
+nav {
+    padding: 17px;
+    margin-top: 5px;
+    border-top: 1px solid #393939;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #f04b1c;
+}
+
+/* SEZIONE INIZIALE */
+
+.hero {
+    background-color: #171717;
+    padding: 75px 10%;
+    min-height: 440px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    border-bottom: 1px solid #383838;
+}
+
+.hero-testo {
+    max-width: 550px;
+}
+
+.etichetta {
+    color: #ff5424;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    line-height: 1.05;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #f04b1c;
+}
+
+.hero-testo > p:not(.etichetta) {
+    color: #d0d0d0;
+    line-height: 1.8;
+}
+
+.bottone {
+    display: inline-block;
+    background-color: #ef4b1b;
+    color: white;
+    text-decoration: none;
+    padding: 15px 23px;
+    margin-top: 18px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 2px solid #ef4b1b;
+}
+
+.bottone:hover {
+    background-color: transparent;
+    color: #ff5424;
+}
+
+.hero-grafica {
+    width: 290px;
+    height: 290px;
+    min-width: 230px;
+    border: 5px solid white;
+    outline: 3px solid #ef4b1b;
+    background-color: #ef4b1b;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transform: rotate(-7deg);
+}
+
+.hero-grafica p {
+    font-family: Georgia, serif;
+    font-size: 39px;
+    line-height: 1;
+    margin: 0;
+    color: #080808;
+}
+
+.hero-grafica strong {
+    color: white;
+    font-size: 43px;
+}
+
+.hero-grafica span {
+    color: #080808;
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+/* PRESENTAZIONE */
+
+.intro {
+    background-color: #f1eee9;
+    color: #171717;
+    text-align: center;
+    padding: 65px 15%;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 12px 0 18px;
+}
+
+.intro p:last-child {
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* CATALOGO */
+
+.catalogo {
+    background-color: #111111;
+    padding: 60px 8%;
+}
+
+.titolo-sezione {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 30px;
+}
+
+.titolo-sezione h2 {
+    margin-bottom: 0;
+}
+
+.prodotti {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.prodotto {
+    background-color: #202020;
+    width: 30%;
+    min-width: 220px;
+    padding: 13px 13px 22px;
+    border: 1px solid #444444;
+}
+
+.prodotto:hover {
+    border: 1px solid #ef4b1b;
+}
+
+.foto {
+   width: 100%;
+    height: 290px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.foto span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #ef4b1b;
+    color: white;
+    padding: 7px 10px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.foto b {
+    color: rgba(255,255,255,0.8);
+    font-size: 85px;
+}
+
+.foto1 { background-color: #8d3926; }
+.foto2 { background-color: #394f59; }
+.foto3 { background-color: #a95a20; }
+.foto4 { background-color: #66514d; }
+.foto5 { background-color: #536044; }
+.foto6 { background-color: #986344; }
+
+.prodotto h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.prodotto p {
+    color: #bdbdbd;
+    font-size: 12px;
+}
+
+.prezzo {
+    display: block;
+    color: #ff5424;
+    font-size: 19px;
+    margin-top: 13px;
+}
+
+.piccolo {
+    margin-top: 12px;
+    padding: 11px 17px;
+}
+
+.nota {
+    color: #999999;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* CHI SIAMO */
+
+.chi-siamo {
+    background-color: #eeeeee;
+    color: #171717;
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.chi-siamo div, .chi-siamo p {
+    width: 50%;
+}
+
+.chi-siamo p {
+    line-height: 1.9;
+}
+
+/* CHALLENGE */
+
+.challenge {
+    text-align: center;
+    background-color: #ef4b1b;
+    color: white;
+    padding: 65px 15%;
+}
+
+.challenge .etichetta {
+    color: #171717;
+}
+
+.challenge p {
+    max-width: 720px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.challenge .bottone-chiaro {
+    background-color: white;
+    border-color: white;
+    color: #171717;
+}
+
+.challenge .bottone-chiaro:hover {
+    background-color: #171717;
+    color: white;
+    border-color: #171717;
+}
+
+/* CONTATTI */
+
+.contatti {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #171717;
+}
+
+.contatti p {
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+.social a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 15px;
+    padding-bottom: 7px;
+    border-bottom: 2px solid #ef4b1b;
+}
+
+.social a:hover {
+    color: #ff5424;
+}
+
+/* PIEDE PAGINA */
+
+footer {
+    background-color: #050505;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 25px;
+    border-top: 3px solid #ef4b1b;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+footer img {
+    width: 125px;
+    height: auto;
+}
+
+/* VERSIONE PER TELEFONI */
+
+@media (max-width: 700px) {
+    nav a {
+        display: inline-block;
+        margin: 9px;
+    }
+
+    .hero, .chi-siamo, .titolo-sezione {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-grafica {
+        width: 220px;
+        height: 220px;
+    }
+
+    .chi-siamo div, .chi-siamo p {
+        width: 100%;
+    }
+
+    .prodotto {
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 30px;
+        
+    }
+    
+}
